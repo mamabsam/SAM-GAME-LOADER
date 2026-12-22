@@ -1,0 +1,247 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap');
+
+:root{
+--bg:#08111f;
+--panel:#111e31;
+--line:#2a3c56;
+--muted:#9aabc2;
+--text:#eef5ff;
+--cyan:#49e5d1;
+--blue:#7191ff;
+--gold:#ffcf79;
+--red:#ff8297;
+}
+
+*{box-sizing:border-box}
+
+body{
+margin:0;
+background:radial-gradient(ellipse at 12% 0,#17345a 0,transparent 37%),var(--bg);
+color:var(--text);
+font-family:Vazirmatn,system-ui,sans-serif;
+}
+
+.wrap{
+width:min(1050px,94%);
+margin:auto;
+padding:26px 0 34px;
+}
+
+header{
+display:flex;
+align-items:center;
+gap:13px;
+margin-bottom:22px;
+}
+
+.logo{
+width:50px;
+height:50px;
+border-radius:16px;
+display:grid;
+place-items:center;
+background:linear-gradient(135deg,var(--cyan),var(--blue));
+color:#06111d;
+font-size:27px;
+font-weight:900;
+box-shadow:0 0 32px #49e5d144;
+}
+
+h1{font-size:17px;margin:0}
+h1 small{color:var(--cyan);font-size:10px}
+header p{font-size:11px;color:var(--muted);margin:2px 0}
+
+.pill{
+margin-right:auto;
+border:1px solid var(--line);
+border-radius:30px;
+padding:7px 12px;
+font-size:10px;
+color:var(--muted);
+}
+
+.hero,.panel{
+background:linear-gradient(145deg,#14243a,#0e1929);
+border:1px solid var(--line);
+border-radius:19px;
+box-shadow:0 17px 50px #0003;
+}
+
+.hero{padding:25px;margin-bottom:17px}
+
+.eyebrow{
+font-size:10px;
+letter-spacing:1.4px;
+color:var(--cyan);
+font-weight:800;
+}
+
+.hero h2{font-size:clamp(25px,5vw,38px);margin:5px 0}
+
+.hero p,.details p{
+font-size:12px;
+line-height:2;
+color:var(--muted);
+max-width:780px;
+}
+
+label{display:block;font-size:12px;margin-bottom:7px}
+
+.inputrow{display:flex;gap:9px}
+
+input{
+flex:1;
+min-width:0;
+background:#081321;
+border:1px solid #3a506e;
+border-radius:11px;
+padding:13px;
+color:white;
+font:inherit;
+direction:ltr;
+text-align:left;
+outline:none;
+}
+
+input:focus{border-color:var(--cyan)}
+
+button{
+border:0;
+border-radius:11px;
+padding:11px 15px;
+font:inherit;
+font-weight:700;
+cursor:pointer;
+}
+
+button:disabled{opacity:.42;cursor:not-allowed}
+
+.primary{
+background:linear-gradient(110deg,var(--cyan),#8ab2ff);
+color:#07121d;
+}
+
+.secondary{
+background:#1c2d46;
+color:#e4edff;
+border:1px solid #3a506e;
+}
+
+.buttons{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+
+.message{
+margin-top:13px;
+padding:10px 12px;
+background:#091523;
+border:1px solid #233650;
+border-radius:10px;
+font-size:11px;
+line-height:1.8;
+color:#c5d5e9;
+}
+
+.columns{
+display:grid;
+grid-template-columns:1.45fr 1fr;
+gap:17px;
+}
+
+.panel{padding:19px}
+
+.paneltitle{
+display:flex;
+align-items:center;
+justify-content:space-between;
+}
+
+.panel h3{margin:4px 0 15px;font-size:17px}
+
+.paneltitle strong{font-size:22px;color:var(--cyan)}
+
+.bar{
+height:10px;
+background:#07101c;
+border-radius:20px;
+overflow:hidden;
+margin:13px 0;
+}
+
+.bar i{
+display:block;
+width:0;
+height:100%;
+border-radius:20px;
+background:linear-gradient(90deg,var(--blue),var(--cyan));
+transition:width .25s;
+}
+
+.stats{
+display:flex;
+gap:13px;
+flex-wrap:wrap;
+color:var(--muted);
+font-size:10px;
+}
+
+.stats b{color:#eaf3ff}
+
+.log{
+height:175px;
+overflow:auto;
+white-space:pre-wrap;
+background:#081321;
+border:1px solid #263a55;
+border-radius:11px;
+padding:12px;
+margin-top:14px;
+font:11px/1.9 monospace;
+color:#bdd1e9;
+}
+
+.snapshots{
+min-height:110px;
+color:var(--muted);
+font-size:11px;
+line-height:2;
+}
+
+.snapshot{
+padding:10px;
+border:1px solid var(--line);
+border-radius:10px;
+margin:8px 0;
+overflow-wrap:anywhere;
+}
+
+.snapshot a{color:var(--cyan)}
+
+.wide{width:100%;margin-top:8px}
+
+.warning{
+margin-top:15px;
+background:#2b2418;
+border:1px solid #55462c;
+color:#e7d2a9;
+border-radius:10px;
+padding:11px;
+font-size:10px;
+line-height:1.9;
+}
+
+.details{margin-top:17px}
+
+footer{
+text-align:center;
+color:#71829b;
+font-size:10px;
+padding:20px 0;
+}
+
+@media(max-width:720px){
+.columns{grid-template-columns:1fr}
+.inputrow{flex-direction:column}
+.inputrow button{width:100%}
+.hero{padding:19px}
+h1{font-size:14px}
+}
