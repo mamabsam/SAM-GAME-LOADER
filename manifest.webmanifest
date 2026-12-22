@@ -1,0 +1,13 @@
+
+{
+  "name": "SAM GAME LOADER V2",
+  "short_name": "SAM Loader",
+  "description": "ابزار ساخت snapshot محدود از منابع ثابت وب",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#08111f",
+  "theme_color": "#08111f"
+}
