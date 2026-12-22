@@ -1,0 +1,76 @@
+
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#08111f">
+<title>SAM GAME LOADER V2</title>
+<link rel="stylesheet" href="styles.css">
+<link rel="manifest" href="manifest.webmanifest">
+</head>
+<body>
+<main class="wrap">
+<header>
+<div class="logo">S</div>
+<div>
+<h1>SAM GAME LOADER <small>V2 · SNAPSHOT BUILDER</small></h1>
+<p>بررسی و ذخیره منابع ثابت وب‌سایت‌ها</p>
+</div>
+<span id="net" class="pill">بررسی اتصال…</span>
+</header>
+
+<section class="hero">
+<div class="eyebrow">PRELOAD WORKSPACE</div>
+<h2>اول بارگذاری، بعد بازی</h2>
+<p>آدرس صفحه را وارد کن. سرورِ متصل، صفحه و منابع ثابتِ هم‌دامنه و قابل‌دسترسی را بررسی می‌کند.</p>
+<form id="scanForm">
+<label for="target">لینک صفحه بازی</label>
+<div class="inputrow">
+<input id="target" type="url" placeholder="https://example.com/game" required>
+<button class="primary">بررسی و پیش‌بارگذاری</button>
+</div>
+</form>
+<div class="buttons">
+<button id="openOriginal" class="secondary" disabled>باز کردن سایت اصلی</button>
+<button id="openSnapshot" class="secondary" disabled>باز کردن نسخه ذخیره‌شده</button>
+</div>
+<div id="message" class="message" aria-live="polite">آدرس را وارد کن و دکمه بررسی را بزن.</div>
+</section>
+
+<section class="columns">
+<article class="panel">
+<div class="paneltitle">
+<div><span class="eyebrow">DOWNLOAD STATUS</span><h3>پیشرفت عملیات</h3></div>
+<strong id="percent">۰٪</strong>
+</div>
+<div class="bar"><i id="bar"></i></div>
+<div class="stats">
+<span>وضعیت: <b id="phase">آماده</b></span>
+<span>منابع: <b id="count">۰</b></span>
+<span>حجم: <b id="bytes">۰ بایت</b></span>
+</div>
+<div id="log" class="log">گزارش عملیات اینجا نمایش داده می‌شود.</div>
+</article>
+
+<aside class="panel">
+<span class="eyebrow">LOCAL SNAPSHOTS</span>
+<h3>نسخه‌های ذخیره‌شده</h3>
+<div id="snapshots" class="snapshots">هنوز نسخه‌ای ثبت نشده است.</div>
+<button id="refresh" class="secondary wide">به‌روزرسانی فهرست</button>
+<div class="warning"><b>توجه:</b> بازی‌های وابسته به سرور اصلی با snapshot ثابت آفلاین نمی‌شوند.</div>
+</aside>
+</section>
+
+<section class="panel details">
+<span class="eyebrow">HOW IT WORKS</span>
+<h3>چه چیزی ذخیره می‌شود؟</h3>
+<p>این نسخه منابع ثابت و قابل‌دریافت هم‌دامنه را بررسی می‌کند. منابع شخص ثالث، محتوای پویا و درخواست‌های پس از اجرای JavaScript تضمین‌شده نیستند.</p>
+</section>
+<footer>SAM GAME LOADER · GITHUB PAGES + PHP BACKEND</footer>
+</main>
+<script src="config.js"></script>
+<script src="progress.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
